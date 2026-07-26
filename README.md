@@ -9,7 +9,7 @@ It all started with an elementary school kid who was bored and looking for somet
 Currently, I am a high school student at SMA Negeri 1 Kabila, actively experimenting, learning, and expanding my horizons across various areas of IT—ranging from game development and web development to exploring robotics and multimedia. To me, technology isn't just code; it's a medium for creative expression and a limitless playground to learn new things.
 
 * 🌍  I'm based in Gorontalo, Indonesia
-* 🖥️  See my portfolio at [fyrd-dev.vercel.app](http://https://fyrd-dev.vercel.app/)
+* 🖥️  See my portfolio at [fyrd-dev.vercel.app](https://fyrd-dev.vercel.app/)
 * 🧠  I'm currently learning everything, no soul lives without learning.
 
 <p align="left">
