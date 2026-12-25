@@ -22,7 +22,7 @@ Currently, I am a high school student at SMA Negeri 1 Kabila, actively experimen
 
 <b>Hackatime Stats</b>
 
-[![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=81797&api_domain=hackatime.hackclub.com&theme=ambient_gradient&custom_title=Hackatime+Stats&layout=compact&langs_count=8)](https://hackatime.hackclub.com)
+[![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=81797&api_domain=hackatime.hackclub.com&theme=ambient_gradient&custom_title=Hackatime+Stats&layout=compact&langs_count=8)](https://hackatime.hackclub.com/@itsjustfarid)
 
 ### Socials
 
